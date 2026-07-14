@@ -4,6 +4,9 @@ Behavior trees are a way of organizing decision-making logic into a tree of smal
 
 In this tutorial, you'll build a tiny behavior tree from scratch that simulates a common pattern: check a cache first, and only call an expensive LLM if the cache misses.
 
+<img width="994" height="631" alt="image-1" src="https://github.com/user-attachments/assets/86b1cbf3-060e-49c2-aa92-b391f8977b4d" />
+
+
 **In this tutorial, you'll learn how to:**
 
 - Represent node outcomes with an `Enum`
